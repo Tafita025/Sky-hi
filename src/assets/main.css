@@ -1,0 +1,7 @@
+@import './base.css';
+@import "tailwindcss";
+body,html{
+    scroll-behavior: smooth;
+    scroll-padding-top: 12px;
+}
+
